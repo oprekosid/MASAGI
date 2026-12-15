@@ -1,0 +1,14 @@
+# Build artifacts & archiso output
+out/
+work/
+*.iso
+*.img
+*.zst
+*.pkg.tar.*
+
+# Temporary / editor / cache files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+__pycache__/
